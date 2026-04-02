@@ -33,8 +33,8 @@ Clone the repository and install the required dependencies:
 
 Bash
 
-git clone https://github.com/serikov-dias/voice-translator-ai.git
-cd voice-translator-ai
+git clone https://github.com/jjestar/tts-python.git
+cd tts-python
 pip install -r requirements.txt
 ⚙️ Configuration & Usage
 The engine prompts for a target language code (e.g., en, es, ru) upon startup.
