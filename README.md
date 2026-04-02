@@ -58,5 +58,5 @@ NMT (Translation): The transcribed segments are cleaned and passed through the t
 
 [ ] Migrate from temporary .wav files to in-memory byte streams (BytesIO) for better I/O performance.
 
-*Authors: *
+*Authors:*
 *Me*
